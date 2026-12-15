@@ -1,42 +1,44 @@
 # Fernando Silva da Luz
 
-**Senior Software Engineer, applied AI** · Montréal, Canada · 16 years in technology, 12 as a software developer  
-[LinkedIn](https://www.linkedin.com/in/fernandosilvadaluz/) · [Email](mailto:fernandosilvadaluz@gmail.com)
+**Senior Software Engineer · Applied AI · Montréal, Canada**
 
-I build production **applied AI systems**, **on-premise local LLM infrastructure**, and **performance-critical C++17 & Python software** across regulated medical devices and consumer products.
+I build software for medical imaging, local AI systems and games. I work mostly in C++, Python and TypeScript. Here you can try my open-source tools, explore Unity projects and see how I use models on local hardware.
 
----
+**[Portfolio and résumés](https://fernandosluz.github.io/)** · [LinkedIn](https://www.linkedin.com/in/fernandosilvadaluz/) · [Email](mailto:fernandosilvadaluz@gmail.com)
 
-### Highlights
+<a href="https://buymeacoffee.com/fernandosluz"><img src=".github/buy-me-a-coffee.png" alt="Buy Me a Coffee to support my open-source work" width="154" align="middle"></a>
 
-- **On-Premise Enterprise AI (Zimmer Biomet · Senior Software Developer, 2023 to present):** Initiated and stood up internal local AI infrastructure on **NVIDIA DGX Spark** under medical-device data governance (admin control plane, API key/access isolation, supervision workflows). Also develop C++17/Qt 5/6 surgical-robotics imaging software, medical segmentation inference backend integration, and GitLab CI automation.
-- **Production LLM Voice Agent (Prologue AI · Senior Software Developer, 2022 to 2023):** Architected and shipped **CrimeTrip**'s end-to-end real-time LLM voice interrogation pipeline (STT → OpenAI API with persona context → ElevenLabs TTS) over FastAPI, Azure Functions, and PlayFab with pre-request rules, approve/reject output validation, retry/stop limits after live token spikes, and post-launch cost/latency monitoring.
-- **Production Computer Vision (BairesDev · Software Engineer, CV, 2020 to 2021):** Built Python CV pipelines (Detectron2, OpenCV, TensorFlow) combining 2D detections, 3D point clouds, and camera geometry for facade window measurement, plus capture-quality gates and a bridge between Unity and React Native.
-- **Rapid Prototyping & Leadership:** Technical Lead for multi-month client projects at RSTcom (2018 to 2019); **7 hackathon podium finishes** (four 1st places, including EIT Digital DeepHack in Italy, FIESP Digital Government, VISA Agitech, and Campus Party HackaEngage).
+## Explore my projects
 
----
+<p>
+  <a href="https://github.com/FernandoSLuz/ai-pulse"><img src=".github/ai-pulse.png" width="49%" alt="AI Pulse. Compare model benchmarks and read AI news on desktop and Android."></a>
+  <a href="https://github.com/FernandoSLuz/agentfare"><img src=".github/agentfare.png" width="49%" alt="AgentFare. Estimate coding costs from local logs. The terminal shows synthetic sessions."></a>
+</p>
+<p>
+  <a href="https://github.com/FernandoSLuz/BranchWeaver-Docs"><img src=".github/branchweaver.png" width="49%" alt="BranchWeaver. Learn how to build branching route maps in Unity."></a>
+  <a href="https://github.com/FernandoSLuz/TurnGauge-Docs"><img src=".github/tempoforge.png" width="49%" alt="TempoForge. Learn how to replay and inspect turn-based battles in Unity."></a>
+</p>
 
-### Upstream Contribution
+- **[AI Pulse](https://github.com/FernandoSLuz/ai-pulse)** brings news, creators and model evaluations into one local dashboard. Try comparing two models on the same task.
+- **[AgentFare](https://github.com/FernandoSLuz/agentfare)** estimates the cost of Claude Code, Codex CLI and Gemini CLI sessions. Run the demo with invented logs to see how it works.
+- **Unity guides** show how to [save a route in BranchWeaver](https://fernandosluz.github.io/BranchWeaver-Docs/tutorials/create-a-playable-map/#starter-runtime-video) and [replay a battle in TempoForge](https://fernandosluz.github.io/TurnGauge-Docs/tutorials/first-battle/). Each guide covers a separate Unity package.
+- **[Lighthouse](https://github.com/FernandoSLuz/match3)** is a Unity sample with source code. Follow a tile swap through two cascades and into a tower defense prototype.
 
-- [**omacom/omarchy-pkgs #2090**](https://github.com/omacom/omarchy-pkgs/pull/2090) (merged November 2026): traced a stability failure on NVIDIA GB10 desktops (ASUS Ascent GX10, DGX Spark class) to a kernel DVFSRC write, reproduced it in 7 of 7 boots, and upstreamed the fix to the Omarchy Linux kernel package.
+## Engineering work
 
-### What I Run
+- **Medical imaging and local AI · Zimmer Biomet, since 2023** — I develop C++17 and Qt imaging applications for surgical robotics, integrate segmentation inference and automate builds in GitLab CI. I also set up local model serving on NVIDIA DGX Spark with access controls and supervision workflows.
+- **Voice interactions · Prologue AI, 2022–2023** — I built the real-time interrogation pipeline for CrimeTrip, connecting speech recognition, the OpenAI API and ElevenLabs speech synthesis with FastAPI, Azure Functions and PlayFab. I added validation, retry limits and cost monitoring after seeing token use spike in live sessions.
+- **Computer vision · BairesDev, 2020–2021** — I combined 2D detections, point clouds and camera geometry to measure windows on building façades. I also worked on capture-quality checks and a Unity bridge for React Native.
+- **Technical leadership** — I led client projects at RSTcom from 2018 to 2019. My teams earned seven hackathon podium finishes, including four first places. [See the projects and awards](https://fernandosluz.github.io/#awards).
 
-- An open-weight 35B LLM served with vLLM behind `llama-swap` on a 128 GB NVIDIA GB10 desktop (141 tokens/s on code, single stream), with a priority guard that keeps LLM requests ahead of image workloads.
+## Local AI and open source
 
----
+I run a 35B open-weight language model on a 128 GB NVIDIA GB10 desktop with vLLM and `llama-swap`. I measured 141 tokens per second on a single code-generation stream on this machine. A priority check keeps language requests available when an image workload would compete for memory.
 
-### Featured Open-Source AI Projects
+I traced a stability issue on GB10 desktops to a kernel DVFSRC write after reproducing it on seven consecutive boots. [The Omarchy kernel packaging fix](https://github.com/omacom/omarchy-pkgs/pull/2090) was merged in November 2026.
 
-| Project | Focus | Stack |
-|---|---|---|
-| [**ai-pulse**](https://github.com/FernandoSLuz/ai-pulse) | Local LLM desktop runtime & model radar with supervised background service, health endpoints, and deterministic fallback | TypeScript, Node.js, Electron, `llama.cpp` (GGUF), SQLite |
-| [**agentfare**](https://github.com/FernandoSLuz/agentfare) | Local-first cost router and session log analyzer for AI coding agents (Claude Code, Codex CLI, Gemini CLI) | Python, CLI, rule-based routing |
+## Tools I use
 
----
-
-### Core Stack
-
-- **AI & LLM Systems:** Voice Agents (STT, LLM, TTS), OpenAI API, ElevenLabs, Guardrails and Output Validation, Cost and Latency Monitoring, Local LLM Serving (vLLM, `llama.cpp`, `llama-swap`, GGUF)
-- **Computer Vision & ML:** Detectron2, OpenCV, TensorFlow, VTK, ITK, 2D/3D Point-Cloud Geometry
-- **Backend & Systems:** Python, FastAPI, TypeScript, Node.js, C++17, C#, Qt 5/6, REST, WebSockets, Azure Functions, SQLite, CMake, Conan, Linux (Arch, x86-64 and aarch64), GitLab CI, GitHub Actions
+- **AI and computer vision** · vLLM, llama.cpp, OpenCV, TensorFlow, VTK, ITK
+- **Applications and services** · C++, Qt, Python, FastAPI, TypeScript, Node.js, C#, Unity, SQLite
+- **Build and delivery** · Linux, CMake, Conan, GitLab CI, GitHub Actions
