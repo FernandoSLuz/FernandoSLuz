@@ -1,16 +1,16 @@
 # Fernando Silva da Luz
 
-**Senior Software Engineer · Applied AI · Montréal, Canada**
+**Senior Applied AI Engineer · Montréal, Canada**
 
-I build voice agents and the systems that keep them reliable. I shipped a voice interaction system on iOS and Android. My open-source work tackles problems that come up when running agents, from a diagnostic check that switches models to a price change that alters yesterday’s bill.
+I build infrastructure for AI agents and local language models. I operate 16 scheduled agents with human review checkpoints, run inference with vLLM and llama-swap, and build tools to measure costs and compare models.
 
 [Portfolio](https://fernandosluz.github.io/) · [Applied AI résumé (PDF)](https://fernandosluz.github.io/assets/resumes/Fernando_Silva_da_Luz_SoftwareDev_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/fernandosilvadaluz/) · [Email](mailto:fernandosilvadaluz@gmail.com)
 
 ## Selected engineering work
 
-- **[Voice AI in a shipped product](https://www.beyondgames.biz/38370/prologue-xr-used-conversational-ai-tech-to-create-the-heist-of-the-century-game/)** · I built CrimeTrip’s voice backend with FastAPI and Azure Functions. Players could question a character out loud. I connected speech recognition, the OpenAI API and 15 voice profiles, then added output checks and retry limits after a spike in token use. The app reached 10,000+ installs.
 - **[A diagnostic check that switched models](https://github.com/NousResearch/hermes-agent/pull/165672#issuecomment-7533973578)** · I reproduced a model switch on a live llama-swap server and proposed a regression test. [The Hermes PR author fixed the lookup and added a test.](https://github.com/NousResearch/hermes-agent/pull/165672#issuecomment-7612748607)
 - **[A kernel fix for NVIDIA GB10](https://github.com/omacom/omarchy-pkgs/pull/2090)** · I reproduced a stability problem on seven consecutive boots, isolated a kernel write and contributed the fix to Omarchy’s kernel package. I also run local inference with vLLM and llama-swap.
+- **[Evaluating models on comparable results](https://github.com/FernandoSLuz/ai-pulse/blob/main/docs/RELIABILITY.md)** · In AI Pulse, I separate missing scores from measured zeros and keep incomplete results out of the main ranking.
 
 ## Try my tools
 
@@ -21,9 +21,11 @@ I build voice agents and the systems that keep them reliable. I shipped a voice 
 
 **[AgentFare](https://github.com/FernandoSLuz/agentfare#try-it-in-10-seconds)** estimates the cost of Claude Code, Codex CLI and Gemini CLI sessions. Try the demo with synthetic logs, or see [how I kept price changes from rewriting historical estimates](https://github.com/FernandoSLuz/agentfare/pull/19).
 
-**[AI Pulse](https://github.com/FernandoSLuz/ai-pulse)** compares model results on the same task. Its [benchmark checks](https://github.com/FernandoSLuz/ai-pulse/blob/main/docs/RELIABILITY.md) distinguish missing scores from measured zeros and keep incomplete rows out of the primary ranking.
+**[AI Pulse](https://github.com/FernandoSLuz/ai-pulse)** compares model results on the same task. The desktop app runs local models through llama.cpp and uses deterministic rules when inference is unavailable.
 
-## Computer vision and interactive products
+## Earlier work in computer vision and interactive products
+
+In 2023, I shipped [CrimeTrip’s voice interaction system](https://www.beyondgames.biz/38370/prologue-xr-used-conversational-ai-tech-to-create-the-heist-of-the-century-game/) on iOS and Android. The app reached 10,000+ installs.
 
 I’ve combined 2D detections, point clouds and camera geometry to measure windows on building façades. I also build Unity tools, games and interactive products in C#.
 
